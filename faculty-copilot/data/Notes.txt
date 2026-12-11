@@ -1,0 +1,32 @@
+FACULTY ASSESSMENT COPILOT — SYNTHETIC DEMO
+Dataset: Synthetic data. All student names and IDs are fictional.
+Scope: 50 students, 8 courses, 4 assessments, 1600 assessment records.
+Curriculum assumption: Anna University B.E. CSE, Regulation 2021, Semester IV. Department was assumed for this demo.
+Course selection: Six theory courses including two with practical components, plus two laboratories. Optional NCC excluded.
+Assessment scheme: IA1, IA2, IA3 each /50. Model /100. Lab assessments use the same simulated format for demonstration.
+Official grading: This is not an official university internal-weightage, eligibility or semester-result calculation.
+Missing marks: AB in Marks means absent. CSV uses blank marks_obtained with exam_status=Absent. Never replace absence with numeric zero.
+Real zero: DEMO-CSE-050 has a genuine present score of zero in CS3452 IA1.
+Comparisons: Normalize each score as marks_obtained / max_marks * 100. Report changes in percentage points.
+Coverage: Exclude absent records from averages and show absent counts separately. Compare trends using matched students/subjects.
+Threshold: A 50% support threshold may be used for demonstration. Configure it in the app. It is not an official pass rule.
+Attendance: Semester-level contextual percentage, not subject-wise or assessment-wise. Synthetic and not designed to explain score changes.
+Data layout: Marks: 400 student-course rows. Students: 50 rows. Subjects: 8 rows. CSV: 1600 assessment rows.
+LLM use: Calculate metrics in code. Let the LLM explain verified results and draft teaching actions.
+Topic analysis: Question-wise or topic-wise marks are not included. Do not infer weak topics from subject totals.
+Source: https://cac.annauniv.edu/aidetails/afug_2021_fu/Revised/IandC/B.E.CSE.pdf
+Prompts: Who improved most from IA1 to model? Which subjects need revision? Who declined? Show the supporting marks.
+
+PLANTED PATTERNS (generation design, not calculated rankings)
+001–005: consistently strong.
+006–011: substantial improvement.
+012–015: model-exam decline.
+016–020: support needed across courses.
+021–024: specific difficulty in Theory of Computation.
+025–028: stronger practical than theory performance.
+029–032: near the 50% demonstration threshold.
+033: absent in IA2 across all eight courses.
+034: absent in model for three courses.
+035–036: isolated absences.
+050: real zero, distinguish from absence.
+Individual rank and action lists must be computed from actual records, not these generation groups.
